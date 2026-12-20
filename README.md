@@ -46,7 +46,7 @@ Python (Pandas, NumPy, SciPy, Scikit-learn) · Matplotlib / Seaborn · Jupyter N
 │   └── clustering/             # Feature preparation, classification and clustering experiments
 ├── docs/
 │   ├── project-report.pdf      # Full project report
-│   ├── presentation.pdf        # Project presentation
+│   ├── Presentation.pdf        # Project presentation
 │   └── poster.pdf              # Project poster
 └── README.md
 ```
