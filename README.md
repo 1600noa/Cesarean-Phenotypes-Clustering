@@ -24,7 +24,7 @@ A stable **two-phenotype solution** emerged from a six-feature preoperative mode
 - **Sensitivity:** removing cervical dilation alone collapsed the structure (stability ARI fell to 0.217), showing the phenotypes reflect a genuine clinical pattern rather than a single dominant variable — and that dilation is central to it.
 - **Outcome validation (descriptive, unadjusted):** the advanced-labor/urgent phenotype was associated with longer median length of stay, higher estimated blood loss, and higher recorded maternal and neonatal morbidity.
 
-## What I did
+## What we did
 
 - **Clinical data auditing and cleaning** of a complex real-world dataset: 125 raw variables audited, conflicting length-of-stay fields resolved, high-cardinality categorical fields reduced into clinically grounded groupings.
 - **Anonymization**, including de-identification of free-text operative notes (the notes were not used in the clustering model).
@@ -61,6 +61,6 @@ The clinical data used in this project belongs to Sheba Medical Center and is **
 
 Regression-based outcome modeling on top of the discovered phenotypes, and NLP-based use of the de-identified operative notes.
 
-## Author
+## Authors
 
-Noa Galanti
+Noa Galanti & Amit Savery
